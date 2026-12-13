@@ -1,5 +1,7 @@
 # trailboss-skills
 
+**Drive your coding-agent herd.** Watch, recover, run, with your agents driving Trailboss too.
+
 Skills that teach coding agents to drive [Trailboss](https://github.com/trailboss-ai/trailboss): how to use its commands and `--json` output, and what an agent may and may not do with them.
 
 | Skill | What it teaches |
