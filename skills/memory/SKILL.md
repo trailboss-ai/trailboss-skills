@@ -17,7 +17,7 @@ Pass the files you're about to change as `files`, as paths from the repository's
 
 The briefing lists matching findings, each with:
 
-- its **standing**: `vouched` means a person confirmed it; `noted` means it was recorded but not confirmed. Rely on vouched findings; check noted ones before acting on them.
+- its **standing**: `vouched` means a person confirmed it; `noted` means it was recorded but not confirmed; `needs review` means a file it's about was changed in another session since. Rely on vouched findings; check noted ones before acting on them; check one that needs review against the code as it is now, and tell the user whether it still holds.
 - **handles** to what it was learned from, with short excerpts.
 
 A briefing may open with **standing orders**: findings a person wants every session to follow. Follow them.
